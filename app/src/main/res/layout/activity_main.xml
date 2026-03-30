@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F2F4F7">
+
+    <TextView
+        android:id="@+id/tvJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator BMI"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#0B1F3A"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/etBerat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan berat badan (kg)"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#0B1F3A"
+        android:textColor="#000000"
+        android:textColorHint="#7A7A7A"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etTinggi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan tinggi badan (cm)"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#0B1F3A"
+        android:textColor="#000000"
+        android:textColorHint="#7A7A7A"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnHitung"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hitung BMI"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#0B1F3A" />
+
+    <TextView
+        android:id="@+id/tvHasil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hasil akan tampil di sini"
+        android:textSize="16sp"
+        android:textColor="#0B1F3A"
+        android:background="#E4E7EC"
+        android:padding="16dp"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
